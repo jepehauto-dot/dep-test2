@@ -1,0 +1,14 @@
+{
+  "name": "dep-test2",
+  "version": "1.0.0",
+  "dependencies": {
+    "expres": "0.0.5",
+    "reac": "0.0.0"
+  }
+}
+
+
+
+
+
+
